@@ -1,0 +1,4 @@
+# Core runtime dependencies. Logging and GUI use the Python standard library.
+playwright>=1.40,<2
+pymupdf>=1.24,<2
+Pillow>=10.0,<13

@@ -1,0 +1,3 @@
+# Demo assets
+
+Local screenshots and sample output may be stored here for development. Do not commit real course links, account credentials, browser profiles, or unsanitized screenshots.

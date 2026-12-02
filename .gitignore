@@ -1,0 +1,31 @@
+# Local Python environments
+.venv*/
+venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and packaging output
+build/
+dist/
+*.spec
+
+# OS / editor metadata
+.DS_Store
+.idea/
+.vscode/
+
+# Local runtime logs and acceptance artifacts
+debug/
+
+# Demo screenshots may contain real course data; keep them local.
+static/demo/*.png
+static/demo/*.jpg
+static/demo/*.jpeg
+
+# Local export archives
+*.zip

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Yuketang Courseware Exporter"
+  short_description: "Export, validate, and archive Yuketang courseware"
