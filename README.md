@@ -6,7 +6,7 @@ A local Windows / macOS tool for exporting Yuketang (雨课堂) courseware. Past
 
 ![雨课堂课件导出工具界面预览](static/demo/gui-export-success.jpg)
 
-[▶ Watch the 26-second demo](static/demo/promo.mp4)
+[▶ Watch the 26-second demo](https://github.com/2921323707/_yuketang/releases/tag/demo-v1)
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
