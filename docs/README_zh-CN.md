@@ -5,7 +5,7 @@
 一个 Windows / macOS 本地工具：粘贴雨课堂课程链接，复用 Chrome 或 Edge 登录态，将学生端可见课件下载为整理好的 JPG、PDF 和 ZIP。
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE)
 
 > 本工具仅供个人学习备份。请仅导出你拥有访问权限的课件，并遵守雨课堂平台及课程规定。
 
@@ -166,4 +166,4 @@ python -m venv .venv
 
 ## 许可证
 
-本项目使用 [MIT License](LICENSE) 开源。
+本项目使用 [MIT License](../LICENSE) 开源。
