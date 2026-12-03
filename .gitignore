@@ -26,6 +26,7 @@ debug/
 static/demo/*.png
 static/demo/*.jpg
 static/demo/*.jpeg
+!static/demo/gui-export-success.jpg
 
 # Local export archives
 *.zip

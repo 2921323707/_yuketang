@@ -4,6 +4,8 @@
 
 A local Windows / macOS tool for exporting Yuketang (雨课堂) courseware. Paste a course link, sign in through Chrome or Edge, and download the original visible slides as organized JPG, PDF, and ZIP files.
 
+![雨课堂课件导出工具界面预览](static/demo/gui-export-success.jpg)
+
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 

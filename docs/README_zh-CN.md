@@ -4,6 +4,8 @@
 
 一个 Windows / macOS 本地工具：粘贴雨课堂课程链接，复用 Chrome 或 Edge 登录态，将学生端可见课件下载为整理好的 JPG、PDF 和 ZIP。
 
+![雨课堂课件导出工具界面预览](../static/demo/gui-export-success.jpg)
+
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE)
 
