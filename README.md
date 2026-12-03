@@ -39,7 +39,8 @@ A local Windows / macOS tool for exporting Yuketang (雨课堂) courseware. Past
 
 2. Double-click `export.command`.
 3. If macOS blocks the first launch, right-click the file, choose **Open**, and confirm the security prompt.
-4. Paste a course link, choose an output directory, and click **Start export**.
+4. If macOS says it cannot verify the app or developer, see [Troubleshooting](docs/TROUBLESHOOTING.md#gatekeeper-quarantine) to remove the quarantine attribute.
+5. Paste a course link, choose an output directory, and click **Start export**.
 
 The macOS launcher creates `.venv` in the project directory and installs missing dependencies. It prefers the official PyPI index, then falls back to Huawei Cloud, Aliyun, and Tsinghua mirrors.
 
